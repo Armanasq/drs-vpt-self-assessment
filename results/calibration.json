@@ -1,0 +1,126 @@
+{
+ "0052->0009": {
+  "fit": "0052",
+  "test": "0009",
+  "n_test": 666,
+  "n_fail_test": 26,
+  "logistic_w": [
+   -5.372783712251943,
+   0.7049528090251272,
+   -3.9105732952556034,
+   0.47282293312853874
+  ],
+  "threshold": -1.706991533098705,
+  "G1_fail_rejected": 0.6923076923076923,
+  "G2_good_rejected": 0.015625,
+  "q": 0.5369928935062055,
+  "C1_cov_gated": 0.7147335423197492,
+  "bound_median_gated_m": 0.154623509761114,
+  "k": 2.088842055138153,
+  "cov_baseline": 0.9429429429429429,
+  "bound_median_baseline_m": 0.6116900788226995,
+  "cov_baseline_on_pass": 0.9686520376175548,
+  "leaked_failures": [
+   {
+    "cond": "occl",
+    "rte": 3.8002270283635537
+   },
+   {
+    "cond": "occl",
+    "rte": 4.488442583066622
+   },
+   {
+    "cond": "occl",
+    "rte": 2.2738414407468577
+   },
+   {
+    "cond": "sparse",
+    "rte": 2.2817781595920517
+   },
+   {
+    "cond": "occl",
+    "rte": 2.3047637404100274
+   },
+   {
+    "cond": "occl",
+    "rte": 4.973045085679547
+   },
+   {
+    "cond": "occl",
+    "rte": 4.246940539091005
+   },
+   {
+    "cond": "occl",
+    "rte": 2.6288228636163575
+   }
+  ],
+  "per_condition": {
+   "full": {
+    "n_pass": 222,
+    "cov": 0.5945945945945946
+   },
+   "sparse": {
+    "n_pass": 219,
+    "cov": 0.9269406392694064
+   },
+   "occl": {
+    "n_pass": 197,
+    "cov": 0.6142131979695431
+   }
+  },
+  "pass": {
+   "G1": false,
+   "G2": true,
+   "C1": false
+  }
+ },
+ "0009->0052": {
+  "fit": "0009",
+  "test": "0052",
+  "n_test": 234,
+  "n_fail_test": 38,
+  "logistic_w": [
+   -9.138804223613894,
+   0.18634546036733435,
+   -3.71020386645354,
+   1.181476342024496
+  ],
+  "threshold": -3.400046894059855,
+  "G1_fail_rejected": 1.0,
+  "G2_good_rejected": 0.45408163265306123,
+  "q": 0.8657624487631547,
+  "C1_cov_gated": 0.9813084112149533,
+  "bound_median_gated_m": 0.3143054116668968,
+  "k": 1.101648699785732,
+  "cov_baseline": 0.8461538461538461,
+  "bound_median_baseline_m": 0.4991835540860178,
+  "cov_baseline_on_pass": 0.9906542056074766,
+  "leaked_failures": [],
+  "per_condition": {
+   "full": {
+    "n_pass": 48,
+    "cov": 1.0
+   },
+   "sparse": {
+    "n_pass": 51,
+    "cov": 0.9803921568627451
+   },
+   "occl": {
+    "n_pass": 8,
+    "cov": 0.875
+   }
+  },
+  "pass": {
+   "G1": true,
+   "G2": false,
+   "C1": false
+  }
+ },
+ "verdict": {
+  "all_G1": false,
+  "all_G2": false,
+  "all_C1": false,
+  "C2": true,
+  "passed": false
+ }
+}
