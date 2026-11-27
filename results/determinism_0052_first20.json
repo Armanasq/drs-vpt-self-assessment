@@ -1,0 +1,23 @@
+{
+ "full": {
+  "n": 20,
+  "median_abs_diff_m": 9.698280714350548e-05,
+  "max_abs_diff_m": 0.0027007481044294124,
+  "rho_run1_run2": 1.0,
+  "n_failure_flip": 0
+ },
+ "sparse": {
+  "n": 20,
+  "median_abs_diff_m": 0.001725992088919992,
+  "max_abs_diff_m": 0.06243190362748244,
+  "rho_run1_run2": 0.9593984962406013,
+  "n_failure_flip": 0
+ },
+ "occl": {
+  "n": 20,
+  "median_abs_diff_m": 0.0022303723360917183,
+  "max_abs_diff_m": 0.205804873301223,
+  "rho_run1_run2": 0.9969924812030074,
+  "n_failure_flip": 0
+ }
+}

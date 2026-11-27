@@ -1,0 +1,30 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pretrained dinov2_vitl14 from torch hub
+[1/222] 9s idx 0 full: 0.34deg 0.083m sig_t 195.1mm | sparse: 0.54deg 0.143m sig_t 589.8mm | occl: 1.31deg 1.249m sig_t 395.1mm
+[11/222] 60s idx 20 full: 0.14deg 0.028m sig_t 178.4mm | sparse: 0.12deg 0.055m sig_t 486.1mm | occl: 0.26deg 0.128m sig_t 490.0mm
+[21/222] 117s idx 40 full: 0.09deg 0.061m sig_t 83.3mm | sparse: 0.29deg 0.051m sig_t 262.0mm | occl: 0.10deg 0.066m sig_t 144.0mm
+[31/222] 178s idx 60 full: 0.07deg 0.085m sig_t 109.8mm | sparse: 0.30deg 0.051m sig_t 455.4mm | occl: 0.10deg 0.072m sig_t 186.0mm
+[41/222] 240s idx 80 full: 0.14deg 0.093m sig_t 107.8mm | sparse: 0.18deg 0.062m sig_t 328.6mm | occl: 0.32deg 0.563m sig_t 171.0mm
+[51/222] 305s idx 100 full: 0.13deg 0.090m sig_t 159.9mm | sparse: 0.23deg 0.065m sig_t 479.8mm | occl: 0.84deg 0.127m sig_t 652.5mm
+[61/222] 368s idx 120 full: 0.12deg 0.064m sig_t 110.2mm | sparse: 0.32deg 0.068m sig_t 347.3mm | occl: 25.70deg 8.088m sig_t 271.7mm
+[71/222] 425s idx 140 full: 0.04deg 0.099m sig_t 83.3mm | sparse: 0.05deg 0.110m sig_t 239.9mm | occl: 0.18deg 0.094m sig_t 168.3mm
+[81/222] 478s idx 160 full: 0.25deg 0.081m sig_t 195.6mm | sparse: 0.27deg 0.056m sig_t 561.1mm | occl: 0.32deg 0.154m sig_t 288.6mm
+[91/222] 535s idx 184 full: 0.21deg 0.050m sig_t 438.8mm | sparse: 0.34deg 0.222m sig_t 1315.7mm | occl: 0.46deg 0.209m sig_t 599.0mm
+[101/222] 597s idx 204 full: 0.26deg 0.020m sig_t 347.0mm | sparse: 0.43deg 0.098m sig_t 977.6mm | occl: 0.66deg 0.135m sig_t 603.2mm
+[111/222] 656s idx 224 full: 0.33deg 0.117m sig_t 194.1mm | sparse: 0.30deg 0.195m sig_t 905.5mm | occl: 0.29deg 0.235m sig_t 400.3mm
+[121/222] 712s idx 244 full: 0.10deg 0.075m sig_t 195.2mm | sparse: 0.37deg 0.190m sig_t 618.2mm | occl: 0.76deg 0.896m sig_t 481.4mm
+[131/222] 766s idx 264 full: 0.06deg 0.087m sig_t 132.5mm | sparse: 0.28deg 0.226m sig_t 454.9mm | occl: 174.02deg 12.745m sig_t 458.6mm
+[141/222] 821s idx 284 full: 0.08deg 0.049m sig_t 148.6mm | sparse: 0.37deg 0.085m sig_t 494.2mm | occl: 0.80deg 0.437m sig_t 352.3mm
+[151/222] 873s idx 304 full: 0.31deg 0.126m sig_t 147.0mm | sparse: 0.40deg 0.088m sig_t 456.9mm | occl: 3.92deg 0.393m sig_t 397.1mm
+[161/222] 926s idx 324 full: 0.10deg 0.056m sig_t 164.2mm | sparse: 0.28deg 0.131m sig_t 531.6mm | occl: 0.14deg 0.080m sig_t 317.0mm
+[171/222] 980s idx 344 full: 0.15deg 0.065m sig_t 189.9mm | sparse: 0.29deg 0.130m sig_t 515.0mm | occl: 0.37deg 0.135m sig_t 198.0mm
+OOM (348, 'occl'), retry 1 in 30 s
+OOM (348, 'occl'), retry 2 in 30 s
+OOM (348, 'occl'), retry 3 in 30 s
+OOM (348, 'occl'), retry 4 in 30 s
+[181/222] 1156s idx 364 full: 0.09deg 0.084m sig_t 158.4mm | sparse: 0.14deg 0.204m sig_t 464.8mm | occl: 0.49deg 0.669m sig_t 447.0mm
+[191/222] 1205s idx 384 full: 0.15deg 0.033m sig_t 131.5mm | sparse: 0.22deg 0.063m sig_t 377.7mm | occl: 0.75deg 1.218m sig_t 155.2mm
+[201/222] 1255s idx 404 full: 0.23deg 0.027m sig_t 103.4mm | sparse: 0.23deg 0.038m sig_t 295.0mm | occl: 0.62deg 0.176m sig_t 701.1mm
+[211/222] 1305s idx 424 full: 0.15deg 0.032m sig_t 102.4mm | sparse: 0.24deg 0.055m sig_t 279.5mm | occl: 0.09deg 0.057m sig_t 155.3mm
+[221/222] 1355s idx 444 full: 0.20deg 0.050m sig_t 104.7mm | sparse: 0.10deg 0.030m sig_t 312.3mm | occl: 0.37deg 0.163m sig_t 498.5mm
+wrote results/kitti_0009.json 666 rows

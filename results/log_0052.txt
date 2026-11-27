@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pretrained dinov2_vitl14 from torch hub
+[1/78] 8s idx 0 full: 0.26deg 0.023m sig_t 243.8mm | sparse: 0.55deg 0.079m sig_t 571.2mm | occl: 2.16deg 0.256m sig_t 665.1mm
+[11/78] 57s idx 10 full: 0.50deg 0.088m sig_t 229.6mm | sparse: 0.49deg 0.055m sig_t 734.6mm | occl: 2.09deg 1.017m sig_t 530.4mm
+[21/78] 112s idx 20 full: 0.38deg 0.042m sig_t 155.3mm | sparse: 0.66deg 0.078m sig_t 836.3mm | occl: 0.58deg 0.292m sig_t 393.4mm
+[31/78] 167s idx 30 full: 0.22deg 0.028m sig_t 122.3mm | sparse: 0.48deg 0.150m sig_t 496.7mm | occl: 0.76deg 0.289m sig_t 431.1mm
+[41/78] 226s idx 40 full: 0.22deg 0.046m sig_t 116.1mm | sparse: 0.31deg 0.030m sig_t 311.2mm | occl: 8.33deg 1.378m sig_t 626.7mm
+[51/78] 290s idx 50 full: 0.36deg 0.019m sig_t 127.0mm | sparse: 0.56deg 0.066m sig_t 406.9mm | occl: 26.96deg 2.302m sig_t 978.5mm
+[61/78] 348s idx 60 full: 0.36deg 0.030m sig_t 172.0mm | sparse: 0.29deg 0.115m sig_t 1028.1mm | occl: 158.50deg 21.729m sig_t 4153.4mm
+[71/78] 400s idx 70 full: 0.26deg 0.031m sig_t 175.9mm | sparse: 1.96deg 0.464m sig_t 864.8mm | occl: 8.26deg 0.391m sig_t 752.8mm
+wrote results/kitti_0052.json 234 rows
