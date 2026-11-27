@@ -1,0 +1,5 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading pretrained dinov2_vitl14 from torch hub
+[1/20] 8s idx 0 full: 0.26deg 0.023m sig_t 243.8mm | sparse: 0.55deg 0.081m sig_t 561.2mm | occl: 2.02deg 0.239m sig_t 661.1mm
+[11/20] 57s idx 10 full: 0.50deg 0.088m sig_t 228.8mm | sparse: 0.50deg 0.055m sig_t 741.7mm | occl: 2.21deg 0.995m sig_t 540.3mm
+wrote results/kitti_0052_repeat20.json 60 rows
