@@ -150,7 +150,7 @@ for n, idx in enumerate(ids):
 def sh(c, cwd):
     try: return subprocess.check_output(c, cwd=cwd, shell=True, text=True).strip()
     except Exception as e: return f"n/a ({e})"
-repo = Path(__file__).resolve().parents[2] / "slam_eval/third_party/drs-vpt"
+import drs_vpt; repo = Path(drs_vpt.__file__).resolve().parents[1]  # the installed DRS-VPT checkout
 prov = dict(argv=sys.argv, utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), host=platform.node(),
             python=platform.python_version(), torch=torch.__version__, gpu=torch.cuda.get_device_name(0),
             drs_vpt_commit=sh("git rev-parse HEAD", repo), drs_vpt_dirty=sh("git status --short | wc -l", repo),

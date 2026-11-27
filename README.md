@@ -1,8 +1,14 @@
 # Does DRS-VPT know when it is wrong?
 
-Self-assessment signals of an image-to-LiDAR localiser, tested on KITTI raw. Independent study, 27 Nov 2026.
-Code: `run.py` (instrumented inference), `analyse.py` (all numbers below). The analysis was fixed in
-`PREREGISTRATION.md` before the full run; the failure-detection section was added afterwards and is marked as exploratory.
+Self-assessment signals of an image-to-LiDAR localiser ([DRS-VPT](https://github.com/ori-drs/drs-vpt)), tested on KITTI raw.
+
+- `run.py`: instrumented inference.
+- `analyse.py`: the diagnosis below. Its analysis was fixed in `PREREGISTRATION.md` before the full run; the
+  failure-detection section was added afterwards and is marked as exploratory.
+- `calibrate.py`: a remedy tested afterwards. Its pass criteria were fixed in `PREREGISTRATION_2.md`, committed before
+  the script existed (see the git history).
+
+![Laplace sigma vs error](figs/fig1_laplace_sigma_vs_error.png)
 
 ## Setup
 
@@ -71,8 +77,40 @@ DRS-VPT holds two different kinds of self-knowledge, and only one of them is exp
   computes: the coarse cloud confidence, the final weighted cost, and coarse-to-fine disagreement.
 
 A downstream consumer, such as a change detector deciding whether a missing object moved or the frame was
-mislocalised, therefore needs a two-part model: a learned validity gate and a separately calibrated local covariance.
-A Laplace covariance alone does not provide that.
+mislocalised, therefore needs two parts: a validity gate and a separately calibrated local covariance. A Laplace covariance alone
+provides neither. The section below tests the obvious way to build both. It does not transfer between drives.
+
+## Pre-registered remedy: a failure gate plus a conformal bound (negative)
+
+Proposed fix: reject frames with a logistic gate on [log cost, `cloud_conf`, log coarse-to-fine disagreement],
+tuned to reject 95 % of failures. Bound the error of the accepted frames with a split-conformal 90 % quantile of
+error / σ_t. Fit on one drive, test on the other, all conditions pooled (`calibrate.py`, `results/calibration.json`).
+
+| | fit 0052 → test 0009 | fit 0009 → test 0052 | pass rule |
+|---|---|---|---|
+| failures rejected by the gate | 69 % (8 of 26 leak) | 100 % | ≥ 90 % |
+| good frames rejected | 1.6 % | 45 % | ≤ 10 % |
+| coverage of the gated 90 % bound | 71.5 % (median bound 0.16 m) | 98.1 % (0.31 m) | 85–95 % |
+| baseline: Laplace σ_t × one factor, no gate | 94.3 % (0.61 m) | 84.6 % (0.50 m) | — |
+
+**It fails in both directions.** Within one drive, failures are separable (AUROC ≈ 0.95). But the score distributions
+shift between the two drives, so a threshold and a quantile fitted on one do not hold on the other. The 0052-fitted
+gate is too lenient on 0009; the 0009-fitted gate is too strict on 0052.
+
+The pooled, ungated baseline lands near nominal coverage only by being 2–3× wider. Two drives cannot separate drive
+shift from condition mix. The next test needs several held-out sequences, not a better model.
+
+![gate and bound](figs/fig4_gate_and_bound.png)
+
+## Reproduce
+
+```bash
+# needs DRS-VPT installed (commit a13d571; weights fulkast/drs_vpt) and KITTI raw 2011_09_26 drives 0052, 0009 + calib
+python run.py <drive_0052_sync> <calib_dir> results/kitti_0052.json
+python run.py <drive_0009_sync> <calib_dir> results/kitti_0009.json --stride 2
+python analyse.py  results/kitti_0052.json results/kitti_0009.json   # CPU, seconds; per-frame results are included
+python calibrate.py results/kitti_0052.json results/kitti_0009.json
+```
 
 ## Limits
 
