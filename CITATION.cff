@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and identify the exact revision used."
+title: "Does DRS-VPT know when it is wrong? Self-assessment of an image-to-LiDAR localiser"
+type: software
+authors:
+  - family-names: "Asgharpoor Golroudbari"
+    given-names: "Arman"
+    orcid: "https://orcid.org/0000-0001-6271-4533"
+repository-code: "https://github.com/Armanasq/drs-vpt-self-assessment"
+url: "https://github.com/Armanasq/drs-vpt-self-assessment"
+preferred-citation:
+  type: generic
+  title: "Does DRS-VPT know when it is wrong? Self-assessment of an image-to-LiDAR localiser"
+  authors:
+    - family-names: "Asgharpoor Golroudbari"
+      given-names: "Arman"
+      orcid: "https://orcid.org/0000-0001-6271-4533"
+  year: 2026
+  url: "https://github.com/Armanasq/drs-vpt-self-assessment"
